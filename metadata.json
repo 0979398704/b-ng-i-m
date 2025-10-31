@@ -1,0 +1,5 @@
+{
+  "name": "Bảng Điểm Thi Karate",
+  "description": "Ứng dụng nhập và quản lý kết quả thi lên cấp cho câu lạc bộ Karate, dựa trên mẫu biểu chính thức.",
+  "requestFramePermissions": []
+}
